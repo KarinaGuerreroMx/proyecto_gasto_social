@@ -1,0 +1,13 @@
+{
+  "base_url": "/",
+  "hostname": "localhost",
+  "password": false,
+  "pid": 9592,
+  "port": 8889,
+  "root_dir": "C:\\Users\\Karina",
+  "secure": false,
+  "sock": "",
+  "token": "e3a7a47dd2a9ee5a2c7d923637e7d7adaf73127548719e64",
+  "url": "http://localhost:8889/",
+  "version": "2.15.0"
+}
